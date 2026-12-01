@@ -133,20 +133,53 @@
     </div>
     <div class="bench">
       <!-- 原创示意图，不使用厂商版权图 -->
-      <svg viewBox="0 0 340 220" role="img" aria-label="Side profile of an adjustable weight bench">
+      <svg viewBox="0 0 340 230" role="img" aria-label="Side profile of an adjustable weight bench with inclined backrest">
         <defs>
-          <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#2b3444"/><stop offset="1" stop-color="#151c28"/>
+          <linearGradient id="padG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#39424f"/><stop offset="1" stop-color="#1a212b"/>
+          </linearGradient>
+          <linearGradient id="padG2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4a5563"/><stop offset="1" stop-color="#232b36"/>
+          </linearGradient>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#9aa7b8"/><stop offset="1" stop-color="#5d6a7c"/>
           </linearGradient>
         </defs>
-        <rect x="40" y="118" width="230" height="17" rx="8" fill="url(#pad)"/>
-        <rect x="40" y="86" width="112" height="17" rx="8" fill="url(#pad)" transform="rotate(-16 40 94)"/>
-        <path d="M60 135 L52 196 M150 135 L150 196 M258 135 L272 196" stroke="#7f8ea6" stroke-width="8" stroke-linecap="round"/>
-        <circle cx="52" cy="199" r="7" fill="#1668e3"/>
-        <circle cx="150" cy="199" r="7" fill="#1668e3"/>
-        <circle cx="272" cy="199" r="7" fill="#1668e3"/>
-        <path d="M152 122 L196 122" stroke="#1668e3" stroke-width="5" stroke-linecap="round"/>
-        <circle cx="199" cy="122" r="5" fill="#1668e3"/>
+
+        <!-- 地面阴影 -->
+        <ellipse cx="170" cy="211" rx="118" ry="7" fill="#c2d4ea" opacity=".55"/>
+
+        <!-- 靠背（后倾 20°） -->
+        <g transform="rotate(-20 96 132)">
+          <rect x="26" y="118" width="92" height="17" rx="8" fill="url(#padG2)"/>
+          <rect x="31" y="121" width="82" height="5" rx="2.5" fill="#5f6b7b" opacity=".5"/>
+        </g>
+
+        <!-- 坐垫 -->
+        <rect x="96" y="122" width="104" height="18" rx="9" fill="url(#padG)"/>
+        <rect x="102" y="125" width="92" height="5" rx="2.5" fill="#6a7686" opacity=".45"/>
+
+        <!-- 主梁 -->
+        <rect x="96" y="140" width="104" height="7" rx="3.5" fill="url(#steel)"/>
+
+        <!-- 前支撑腿 -->
+        <path d="M104 146 L92 196" stroke="url(#steel)" stroke-width="9" stroke-linecap="round"/>
+        <!-- 后支撑腿 -->
+        <path d="M196 146 L212 196" stroke="url(#steel)" stroke-width="9" stroke-linecap="round"/>
+        <!-- 底部横梁 -->
+        <path d="M92 198 L212 198" stroke="#6f7d90" stroke-width="8" stroke-linecap="round"/>
+
+        <!-- 脚垫 -->
+        <rect x="80" y="200" width="24" height="9" rx="4.5" fill="#1668e3"/>
+        <rect x="200" y="200" width="24" height="9" rx="4.5" fill="#1668e3"/>
+
+        <!-- 调节销（靠背角度锁） -->
+        <circle cx="104" cy="131" r="7" fill="#fff" stroke="#1668e3" stroke-width="3"/>
+        <circle cx="104" cy="131" r="2" fill="#1668e3"/>
+
+        <!-- 角度指示弧 -->
+        <path d="M74 108 A34 34 0 0 1 100 100" stroke="#1668e3" stroke-width="2.5" fill="none" opacity=".8"/>
+        <circle cx="100" cy="100" r="3" fill="#1668e3" opacity=".9"/>
       </svg>
     </div>
   </div>
